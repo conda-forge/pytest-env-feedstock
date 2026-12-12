@@ -1,5 +1,5 @@
 {% set name = "pytest-env" %}
-{% set version = "1.10.0" %}
+{% set version = "1.10.1" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 source:
   fn: {{ name }}-{{ version }}.tar.gz
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 6c91d02b954d34b18c8868d0535443eaf3c4987ecaa9c6f5a3e1050895545bb3
+  sha256: 40aedf0171a528da25394d6142813d3457cea57967126904e27716cd3d64c641
 
 build:
   number: 0
