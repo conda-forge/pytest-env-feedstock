@@ -19,6 +19,7 @@ requirements:
   host:
     - pip
     - python {{ python_min }}
+    - python-sbom >=0.1.2
     - python-sbom-backend >=0.1
     - hatch-fancy-pypi-readme >=25.1
     - hatch-vcs >=0.5
