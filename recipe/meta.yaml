@@ -1,5 +1,5 @@
 {% set name = "pytest-env" %}
-{% set version = "1.11.0" %}
+{% set version = "1.11.2" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 source:
   fn: {{ name }}-{{ version }}.tar.gz
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: b81ca08112684f94f2220638ed1c3799164c352acb6b4c6e22005390e164fc7f
+  sha256: c5f77ab5512351059ab8d49e163e13207ca31bb36355a07ae590cc813fdbe0ba
 
 build:
   number: 0
@@ -20,6 +20,7 @@ requirements:
     - pip
     - python {{ python_min }}
     - python-sbom >=0.1.2
+    - python-sbom-backend >=0.1
     - hatch-fancy-pypi-readme >=25.1
     - hatch-vcs >=0.5
     - hatchling >=1.32.4
